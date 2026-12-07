@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/_Documents/words/qld words- Event-specific chorus wave and electron seed population models in DREAM3D using the Van Allen Probes/","noteIcon":"default","created":"2026-06-15T09:49:45.946+08:00","updated":"2025-11-01T11:57:00.627+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/_Documents/words/qld words- Event-specific chorus wave and electron seed population models in DREAM3D using the Van Allen Probes/","noteIcon":"default","created":"2026-06-15T09:49:45.946+08:00","updated":"2026-09-29T00:18:46.272+08:00","dg-note-properties":{}}
 ---
 
 ### 0.1.1 Event-specific chorus wave and electron seed population models in DREAM 3 D using the Van Allen Probes  
@@ -74,7 +74,7 @@ hiss wave对辐射带电子的关键影响: 投掷角散射与损失
 - magnetic latitude (MLAT)
 - replenish 补充, 再次装满
 - profound (见解)深刻的
-- the Living With a Star program strategy 参见 [[_Documents/references/1-2 LWS 计划\|1-2 LWS 计划]]
+- the Living With a Star program strategy 参见 [[_Documents/appendix/references/1-2 LWS 计划\|1-2 LWS 计划]]
 - methodology 方法论, 一套方法
 - improved 改良的
 - snapshot 快照; 简况

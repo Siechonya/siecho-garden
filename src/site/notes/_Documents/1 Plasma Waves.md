@@ -1,6 +1,8 @@
 ---
-{"dg-publish":true,"permalink":"/_Documents/1 Plasma Waves/","noteIcon":"default","created":"2026-06-15T09:49:36.645+08:00","updated":"2026-06-18T16:06:20.000+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/_Documents/1 Plasma Waves/","noteIcon":"default","created":"2026-06-15T09:49:36.645+08:00","updated":"2026-12-03T17:12:55.000+08:00","dg-note-properties":{}}
 ---
+
+[[_Documents/文献索引\|返回文献索引]]
 
 # 总览%
 ```table-of-contents
@@ -18,17 +20,19 @@ debugInConsole: false # Print debug info in Obsidian console
 # 约定格式说明%
 本文件后续的文献整理满足以下格式, 以方便查阅/回忆:
 
-|       | 含义            |
-| ----- | ------------- |
-| 文件名   | 论文研究方向        |
-| 一 级标题 | 论文索引和论文标题     |
-| 一级标题后 | JGR 引用格式      |
-| 简述    | 论文的主要技术实现和结果. |
-| 链接    | 论文的本地链接       |
-| 补充    | 其他说明, 包括生词本等等 |
+|       | 含义                                                                                                                                     |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| 文件名   | 论文研究方向                                                                                                                                 |
+| 一 级标题 | 论文索引和论文标题（标记 `have read`, `read partially`, `ai generated`，`read ai generated` (只读过 ai 生成的笔记)，`ai generated, read origin` (读过原文并完成修订)） |
+| 一级标题后 | JGR 引用格式                                                                                                                               |
+| 简述    | 论文的主要技术实现和结果                                                                                                                           |
+| 链接    | 论文的本地链接                                                                                                                                |
+| 补充    | 其他说明, 包括生词本等等                                                                                                                          |
 
 # 1 Analytical chorus wave model derived from Van Allen Probe  observations. (have read)
 Wang, D., Shprits, Y. Y., Zhelavskaya, I. S., Agapitov, O. V., Drozdov, A. Y., & Aseev, N. A. (2019). Analytical chorus wave model derived from Van Allen Probe  observations. _Journal of Geophysical Research: Space Physics_, 124, 1063–1084. https://doi.org/10.1029/2018JA026183
+{ #paper-wang-2019-d11f41}
+
 ## 1.1 简述
 开发了一个 upper-band chorus (UBC; 0.5 fce < f < fce ) and lower-band chorus (LBC; 0.05 fce < f < 0.5 fce ) waves 的均方根振幅 $B_w^2$ 和频率的多项式回归 model, 使用较低阶数的多项式实现了较高的平均相关系数 $R^2(>0.9)$ 的 model 构建.   
 
@@ -88,8 +92,18 @@ upper-band chorus waves on the nightside is narrower than that on the dayside.
 ## 1.3 补充
 文章阅读中遇到的生词和略缩词在: [[_Documents/words/qld words- Analytical chorus wave model derived from Van Allen Probe  observations\|qld words- Analytical chorus wave model derived from Van Allen Probe  observations]]
 
+| 术语 | 含义 |
+| --- | --- |
+| 1.1 合声波与上下频带 | [[_Documents/appendix/1 Plasma Waves#1.1 合声波与上下频带\| 以赤道电子回旋频率区分两类频带]] |
+| 1.2 L 壳、磁纬度与磁当地时 | [[_Documents/appendix/1 Plasma Waves#1.2 L 壳、磁纬度与磁当地时\| 分别描述径向层次、沿磁力线位置和太阳相对方位]] |
+| 1.3 均方根幅度与磁场功率谱 | [[_Documents/appendix/1 Plasma Waves#1.3 均方根幅度与磁场功率谱\| 扩散依赖平方幅度，RMS 与普通平均不能互换]] |
+| 1.4 Kp 标度因子与可分离参数化 | [[_Documents/appendix/1 Plasma Waves#1.4 Kp 标度因子与可分离参数化\| 在其他条件固定时用幅度缩放简化扩散计算]] |
+| 1.5 多项式回归与模型适用域 | [[_Documents/appendix/1 Plasma Waves#1.5 多项式回归与模型适用域\| 拟合统计分布，不保证任意事件或域外条件的准确性]] |
+
 # 2 Event-specific chorus wave and electron seed population models in DREAM 3D using the Van Allen Probes (have read)
 Tu, W., G. S. Cunningham, Y. Chen, S. K. Morley, G. D. Reeves, J. B. Blake, D. N. Baker, and H. Spence (2014), Event-specific chorus wave and electron seed population models in DREAM 3 D using the Van Allen Probes, _Geophys. Res. Lett._, 41, 1359–1366, doi:10.1002/2013GL058819.
+{ #paper-tu-2014-ef53fd}
+
 ## 2.1 简述  
 研究了 2012 年 10月 6-11 日的"double dip"事件. 基于简化版的 Fokker-Planck 方程(忽略了部分的交叉项 $D_{\alpha L}$ 和 $D_{pL}$):
 $$   
@@ -124,10 +138,20 @@ $$
 ## 2.2 链接
 本地 [1.2 Tu et al. - 2014 - Event-specific chorus wave and electron seed population models in DREAM 3D using the Van Allen Probes.pdf](/img/user/_Documents/docs/1%20Plasma%20Waves/1.2%20Tu%20et%20al.%20-%202014%20-%20Event-specific%20chorus%20wave%20and%20electron%20seed%20population%20models%20in%20DREAM%203D%20using%20the%20Van%20Allen%20Probes.pdf)
 ## 2.3 补充
+| 术语 | 含义 |
+| --- | --- |
+| 2.1 相空间密度与通量 | [[_Documents/appendix/1 Plasma Waves#2.1 相空间密度与通量\| 本文 PSD 是粒子相空间密度，不是波动功率谱]] |
+| 2.2 DREAM3D 的三个维度与混合扩散 | [[_Documents/appendix/1 Plasma Waves#2.2 DREAM3D 的三个维度与混合扩散\| 径向、俯仰角和动量演化共同决定粒子分布]] |
+| 2.3 最后闭合漂移壳与磁层顶损失 | [[_Documents/appendix/1 Plasma Waves#2.3 最后闭合漂移壳与磁层顶损失\| 外侧粒子被抽空后，向外扩散会继续传递损失]] |
+| 2.4 种子电子与低能边界 | [[_Documents/appendix/1 Plasma Waves#2.4 种子电子与低能边界\| 强波加速还需要持续、正确的低能粒子供给]] |
+| 2.5 事件特定输入与统计模型 | [[_Documents/appendix/1 Plasma Waves#2.5 事件特定输入与统计模型\| 描述这一次事件的驱动，不把代理输入当成处处直接观测]] |
+
 文章阅读中遇到的生词以及**一些关键概念**在: [[_Documents/words/qld words- Event-specific chorus wave and electron seed population models in DREAM3D using the Van Allen Probes\|qld words- Event-specific chorus wave and electron seed population models in DREAM3D using the Van Allen Probes]]  
 
 # 3 Calculation of pitch angle and energy diffusion coefficients with the PADIE code (have read)
 Glauert, S. A., and R. B. Horne (2005), Calculation of pitch angle and energy diffusion coefficients with the PADIE code, _J. Geophys. Res._, 110, A04206, doi:10.1029/2004JA010851.
+{ #paper-glauert-2005-d73518}
+
 ## 3.1 主要内容    
 > **[部分摘要]**
 > $\quad$ 提出了一种计算磁化冷等离子体(magnetized plasma)中共振波粒相互作用( resonant wave-particle interactions )的完全相对论性准线性投掷角和能量扩散系数(fully relativistic quasi-linear pitch angle and energy diffusion coefficients)的计算程序(PADIE).  与以往的代码不同，这里采用了完整的电磁色散关系( the full electromagnetic dispersion relation)，因此对于等离子体频率(plasma-frequency)与回旋频率(cyclotron frequency)的任何比值 $\omega_{pe}/|\Omega_e|$, 涉及以冷等离子体为主(predominantly cold plasma)的任何线性电磁波模式的相互作用(interactions involving any linear electromagnetic wave mode)都能得到处理. 
@@ -186,15 +210,13 @@ g(X)=
 with~ X=\tan(\psi)
 \end{aligned}
 $$
-扩散系数因此可以写作(推导参见 [[_Documents/references/1-3 Appendix A\|1-3 Appendix A]]):
+扩散系数因此可以写作(推导参见 [[_Documents/appendix/references/1-3 Appendix A\|1-3 Appendix A]]):
 $$
-\boxed{
 \begin{align}
 D_{\alpha\alpha} &= \sum_{n = n_{l}}^{n_{h}} \int_{X_{\min}}^{X_{\max}} XdXD_{\alpha\alpha}^{nX} \tag{1}\\ 
 D_{\alpha p} &= D_{p\alpha} = \sum_{n = n_{l}}^{n_{h}} \int_{X_{\min}}^{X_{\max}} XdXD_{\alpha p}^{nX}\tag{2}\\ 
 D_{pp} &= \sum_{n = n_{l}}^{n_{h}} \int_{X_{\min}}^{X_{\max}} XdXD_{pp}^{nX}\tag{3}
 \end{align} 
-}
 $$
 其中:
 $$
@@ -207,7 +229,7 @@ D_{\alpha p}^{nX} &= D_{\alpha\alpha}^{nX} \left[ \frac{\sin\alpha\cos\alpha}{n\
 D_{pp}^{nX} &= D_{\alpha\alpha}^{nX} \left[ \frac{\sin\alpha\cos\alpha}{n\Omega_{\sigma}/(\gamma\omega_{i}) - \sin^{2}\alpha} \right]_{k_{||i}}^{2} \tag6
 \end{align}
 $$
-$\sigma$ 是 particles' species. $i$ 的求和意味着多重共振. ${|\Phi_{n,k}|^2}$ 依赖于具体波模式的折射率(refractive index), 参见 [[_Documents/references/1-3 Appendix A\|1-3 Appendix A]]. 以及 $\omega_i$ 必须满足共振条件和色散关系:  
+$\sigma$ 是 particles' species. $i$ 的求和意味着多重共振. ${|\Phi_{n,k}|^2}$ 依赖于具体波模式的折射率(refractive index), 参见 [[_Documents/appendix/references/1-3 Appendix A\|1-3 Appendix A]]. 以及 $\omega_i$ 必须满足共振条件和色散关系:  
 $$
 \omega - k_{\parallel}v_{\parallel} = n\Omega_{\sigma}/\gamma 
 ,\quad
@@ -287,7 +309,7 @@ D_{EE}=\frac{c^{2}E(E + 2E_{0})}{(E + E_{0})^{2}}D_{pp}
 D_{\alpha E}=\frac{c^{2}E}{(E + E_{0})}D_{\alpha p}
 }
 $$
-推导过程可见 [[_Documents/references/1-3 Appendix C\|1-3 Appendix C]].  
+推导过程可见 [[_Documents/appendix/references/1-3 Appendix C\|1-3 Appendix C]].  
 ### 3.1.5 在地球辐射带的应用  
 波粒相互作用对电子损失到大气层&加速有重要作用, 在此将其分为 Chorus, EMIC, Z mode 以分别研究其波粒相互作用的特性. 主要是计算了扩散系数.
 #### Whistler-Mode Chorus Waves  
@@ -360,10 +382,158 @@ $$
 ## 3.2 链接
 本地 [Glauert & Horne - 2005 - Calculation of pitch angle and energy diffusion coefficients with the PADIE code](/img/user/_Documents/docs/1%20Plasma%20Waves/1.3%20Glauert%20&%20Horne%20-%202005%20-%20Calculation%20of%20pitch%20angle%20and%20energy%20diffusion%20coefficients%20with%20the%20PADIE%20code.pdf)
 ## 3.3 补充
+| 术语 | 含义 |
+| --- | --- |
+| 3.1 准线性扩散 | [[_Documents/appendix/1 Plasma Waves#3.1 准线性扩散\| 用许多弱波粒作用的统计累积描述分布演化]] |
+| 3.2 共振条件与回旋谐波 | [[_Documents/appendix/1 Plasma Waves#3.2 共振条件与回旋谐波\| 同时满足波色散与粒子所见频率的匹配]] |
+| 3.3 扩散系数的定义与单位 | [[_Documents/appendix/1 Plasma Waves#3.3 扩散系数的定义与单位\| 本文把动量因子纳入角扩散和混合系数]] |
+| 3.4 混合扩散与变量耦合 | [[_Documents/appendix/1 Plasma Waves#3.4 混合扩散与变量耦合\| 俯仰角和动量的相关变化决定二维扩散方向]] |
+| 3.5 波法向角与冷等离子体色散 | [[_Documents/appendix/1 Plasma Waves#3.5 波法向角与冷等离子体色散\| 传播角改变偏振、共振根和粒子散射范围]] |
+| 3.6 弹跳平均与赤道俯仰角 | [[_Documents/appendix/1 Plasma Waves#3.6 弹跳平均与赤道俯仰角\| 按沿轨道停留时间整合局地作用，并转换角度坐标]] |
+
  文章阅读中遇到的生词以及**一些关键概念**在在: [[_Documents/words/qld words- Calculation of pitch angle and energy diffusion coefficients with the PADIE code\|qld words- Calculation of pitch angle and energy diffusion coefficients with the PADIE code]]  
 
 # 4 Do oblique Alfvén/ion-cyclotron or fast-mode/whistler waves dominate the dissipation of solar wind turbulence near the proton inertial length?
 He, J., Tu, C., Marsch, E., & Yao, S. (2012). Do oblique Alfvén/ion-cyclotron or fast-mode/whistler waves dominate the dissipation of solar wind turbulence near the proton inertial length? _The Astrophysical Journal Letters_, 745(1), L 8. [https://doi.org/10.1088/2041-8205/745/1/L8](https://doi.org/10.1088/2041-8205/745/1/L8)
+{ #paper-he-2012-ce44d4}
+
+## 4.1 补充：术语
+| 术语 | 含义 |
+| --- | --- |
+| 4.1 采样角与波传播角 | [[_Documents/appendix/1 Plasma Waves#4.1 采样角与波传播角\| 流向与场的夹角不等于波矢与场的夹角]] |
+| 4.2 小波带通重构与局地背景场 | [[_Documents/appendix/1 Plasma Waves#4.2 小波带通重构与局地背景场\| 在明确的尺度和参照方向上分析磁涨落]] |
+| 4.3 Hodogram 与偏振椭圆 | [[_Documents/appendix/1 Plasma Waves#4.3 Hodogram 与偏振椭圆\| 结合旋转手性与椭圆长轴方向诊断波动]] |
+| 4.4 约化磁螺度与磁压缩性 | [[_Documents/appendix/1 Plasma Waves#4.4 约化磁螺度与磁压缩性\| 联合比较旋转与平行、横向涨落，避免单指标判别]] |
+| 4.5 阿尔芬分支与哨声分支的联合判别 | [[_Documents/appendix/1 Plasma Waves#4.5 阿尔芬分支与哨声分支的联合判别\| 本文比较支持特定波模，但未直接测出其加热份额]] |
+## 4.2 简述
+本文为太阳风离子尺度的波模判别增加了一项关键观测：**在采样流向近乎垂直于局地磁场时，1–3 s 磁涨落呈右手椭圆偏振，而且椭圆长轴垂直于局地磁场。** 作者把这两个特征与线性动理学预测联合比较，认为它们支持谱断点附近的斜向阿尔芬／离子回旋分支占优，而与所比较的近垂直快模／哨声分支不同。主要证据是磁偏振及其相对背景场的朝向。
+### 4.2.1 数据、采样几何与小波重构（原文 §2、式 2）
+数据来自 **2008 年 2 月 13 日 STEREO/IMPACT/MAG 的外向磁场扇区观测**。采用 RTN 坐标：R 为径向，近似太阳风采样方向；T、N 为两个横向方向。作者在垂直于 R 的 T–N 平面中画出 $\delta B_T$ 与 $\delta B_N$ 的 hodogram，即按时间连接磁涨落矢量端点的轨迹。后文以 $\mathbf B_0$ 简写局地背景场 $\mathbf B_{0,\mathrm{local}}$。
+
+需要区分两个角度：$\theta_{VB}=\angle(\mathbf V_{\mathrm{SW}},\mathbf B_0)$ 描述流向与磁场的采样几何；$\theta_{kB}=\angle(\mathbf k,\mathbf B_0)$ 描述波矢与场的传播几何。观测按前者分组，理论按后者计算。当 $\theta_{VB}\simeq90^\circ$ 时，$\mathbf B_0$ 几乎位于 T–N 平面内，因而可以直接比较偏振椭圆长轴与背景场在该平面内的朝向。
+
+为提取离子尺度附近的涨落，先取得各磁场分量的复小波系数 $\widetilde B_i(s_j,t_n)$，再只对 $[s_{j_1},s_{j_2}]=[1,3]\,\mathrm{s}$ 的尺度求和：
+$$
+\delta B_i(t_n)=
+\frac{\delta j\,\delta t^{1/2}}{C_\delta\psi_0(0)}
+\sum_{j=j_1}^{j_2}
+\frac{\operatorname{Re}\{\widetilde B_i(s_j,t_n)\}}{s_j^{1/2}}.
+$$
+其中 $i$ 表示磁场分量，$t_n$ 是第 $n$ 个采样时刻，$s_j$ 是第 $j$ 个小波尺度，$\delta t$ 为采样间隔，$\delta j$ 为对数尺度的离散间隔，$\operatorname{Re}$ 表示取实部；本文取 $\psi_0(0)=\pi^{-1/4}$、$C_\delta=0.776$。这样得到的是所选尺度段的带通波形，随后用其时间顺序、两个分量的相位关系及幅度绘制偏振轨迹。这里的 1–3 s 是航天器观测时间尺度。
+### 4.2.2 代表性观测：手性之外，还要看椭圆朝向（原文图 1）
+图 1(a) 先给出约化磁螺度 $\sigma_m^r$ 随采样角和观测周期的分布：在该外向磁场扇区，近场向采样的小尺度成分呈负螺度，而近横向采样的主要成分呈正螺度。图 1(b)、(c) 进一步给出具体波形的偏振轨迹。
+![_Documents/docs/mineru_output/1.4 He_2012_ApJL_745_L8/images/fig1-full.png\|center\|760](/img/user/_Documents/docs/mineru_output/1.4%20He_2012_ApJL_745_L8/images/fig1-full.png)
+*Figure 1：(a) 约化磁螺度的采样角—周期分布；(b) $\theta_{VB}<10^\circ$ 的近场向采样；(c) $80^\circ<\theta_{VB}<90^\circ$ 的近横向采样。红箭头标记时间演化方向，蓝线表示局地背景场在图面内的方向。*
+- **近场向窗口**：11:29:11–11:29:32 UT，轨迹近圆形、左手旋转。作者给出的候选包括沿场传播的阿尔芬／离子回旋波，以及反场向传播的哨声波。
+- **近横向窗口**：05:13:10–05:13:21 UT，轨迹为右手椭圆；其长轴与蓝色背景场方向近乎垂直，垂直于场的分量幅度约为沿场分量的 4 倍。
+
+第二个窗口提供了本文最重要的几何信息：背景场已接近图面，长轴垂直于场意味着图面内主要磁涨落也垂直于场。因此，判别依据同时包含**旋转手性**和**哪个方向的分量较强**。
+### 4.2.3 另外九个窗口：这一几何关系能否重复出现？（原文图 2）
+作者在同一天另选九个满足 $80^\circ<\theta_{VB}<90^\circ$ 的窗口，均观察到右手椭圆，以及长轴与背景场近乎垂直的关系。其垂直／平行分量幅度比通常为
+$$
+\frac{\lvert\delta B_\perp\rvert}{\lvert\delta B_\parallel\rvert}\simeq2\text{–}4.
+$$
+![_Documents/docs/mineru_output/1.4 He_2012_ApJL_745_L8/images/fig2-full.png\|center\|960](/img/user/_Documents/docs/mineru_output/1.4%20He_2012_ApJL_745_L8/images/fig2-full.png)
+*Figure 2：九个近横向采样窗口的 T–N 偏振轨迹。各面板中蓝线随局地背景场方向变化，椭圆长轴仍大致与之垂直；红箭头给出旋转方向。*
+这种重复出现的相对朝向，使结果不只依赖图 1(c) 的单个例子。这里的 2–4 是文中两个分量的**幅度比／椭圆轴比**；它对应的反比约为 0.25–0.5，不能直接写成三分量磁场的压缩功率占比。
+### 4.2.4 线性计算怎样区分两个候选分支？（原文 §3、图 3）
+理论计算取近 1 AU 的代表性参数：质子热压与磁压之比 $\beta_p=1$、阿尔芬速度与光速之比 $V_A/c=10^{-4}$，并设 $T_p=T_e$。分别计算 $\theta_{kB}=60^\circ,80^\circ,89^\circ$ 的阿尔芬／离子回旋分支与快模／哨声分支。图 3 的红线均为 $89^\circ$，即近垂直传播。
+
+理论横轴为 $k c/\omega_{pp}=k d_p$，其中 $k$ 为波数大小，$\omega_{pp}$ 为质子等离子体角频率（原文记作 $\omega_p$），$d_p=c/\omega_{pp}$ 为质子惯性长度。$k d_p\simeq1$ 表示 $1/k$ 接近 $d_p$；若使用波长 $\lambda=2\pi/k$，还需保留 $2\pi$。四行依次为归一化实频率 $\omega_r/\Omega_p$、阻尼率 $\gamma/\Omega_p$、归一化磁螺度 $\sigma_m$ 和分量幅度比
+$$
+C_{\mathrm{amp}}=
+\frac{\lvert\delta B_\parallel\rvert}{\lvert\delta B_\perp\rvert}.
+$$
+这里 $\Omega_p$ 为质子回旋角频率，负的 $\gamma$ 表示阻尼。$C_{\mathrm{amp}}$ 沿用原图的幅度比定义；小于 1 表示垂直分量较强。
+![_Documents/docs/mineru_output/1.4 He_2012_ApJL_745_L8/images/fig3-full.png\|center\|860](/img/user/_Documents/docs/mineru_output/1.4%20He_2012_ApJL_745_L8/images/fig3-full.png)
+*Figure 3：左列为阿尔芬／离子回旋分支，右列为快模／哨声分支；自上而下比较频率、阻尼、磁螺度和磁压缩幅度比。红线的传播角为 $89^\circ$，其余两条分别为 $60^\circ$ 和 $80^\circ$，以曲线旁的角度标记区分。*
+两个分支在近垂直传播时都比所比较的较小传播角情况阻尼弱，因此要进一步看偏振差异。近 $k d_p\sim1$ 及其以上的红线显示：阿尔芬分支具有正磁螺度，且 $C_{\mathrm{amp}}<1$；哨声分支的螺度在这一尺度附近由近零转为负值，且 $C_{\mathrm{amp}}>1$。它们对应不同的旋转手性和椭圆长轴朝向。
+### 4.2.5 从理论椭圆回到观测：联合诊断如何闭合？（原文图 4、§3–4）
+图 4 把理论的分量相位与幅度画成与观测相近的椭圆表示，直接展示上面的差别。背景场向上，横轴为垂直于场的磁涨落，纵轴为沿场的磁涨落；图面垂直于波矢。
+![_Documents/docs/mineru_output/1.4 He_2012_ApJL_745_L8/images/fig4-full.png\|center\|760](/img/user/_Documents/docs/mineru_output/1.4%20He_2012_ApJL_745_L8/images/fig4-full.png)
+*Figure 4：$\theta_{kB}=89^\circ$ 时，左为阿尔芬分支，右为哨声分支。蓝箭头表示背景磁场，红箭头表示偏振旋转方向；实线和点线椭圆分别对应 $k d_p=1$ 与 $k d_p=5$。左右旋称谓沿用原文图的观察约定。*
+
+| 诊断量 | 近横向采样的观测 | 近垂直阿尔芬分支 | 近垂直哨声分支 |
+| --- | --- | --- | --- |
+| 旋转手性 | 右手 | 右手 | 在所比较尺度转为左手 |
+| 椭圆长轴相对背景场 | 垂直 | 垂直 | 平行 |
+| 图面内平行／垂直幅度比 | 约 0.25–0.5 | 小于 1 | 大于 1 |
+
+观测图面垂直于采样方向 R，理论图面则垂直于波矢 $\mathbf k$。作者用一个采样解释连接两者：假定不同传播角成分具有相同的幂律谱指数，沿 R 或反 R 的波可能对规整的 T–N 偏振贡献更大；若此时背景场又近乎垂直于 R，就对应 $\theta_{kB}\simeq90^\circ$ 的理论情形。**这是作者关于主要采样贡献的解释，单星并未直接解出真实波矢。** 同样，图 1 的 $\sigma_m^r$ 是观测约化螺度，图 3 的 $\sigma_m$ 属于单一理论波模，比较二者时需要保留上述几何联系。
+
+作者据此认为，**右手偏振、椭圆长轴垂直于场和垂直磁涨落较强的组合，是斜向动理学阿尔芬／离子回旋波在所研究谱断点附近占优的强观测证据**。这篇论文的贡献在于给出可操作的联合波模诊断；讨论其“耗散区”结论时，应区分磁偏振所支持的波模归属与进一步需要计算的能量耗散、粒子加热率。
+## 4.3 链接
+- [原文 PDF](/img/user/_Documents/docs/1%20Plasma%20Waves/1.4%20He_2012_ApJL_745_L8.pdf)：第 2 页为重构公式及分析方法，第 3–4 页为观测图 1、2，第 5 页为理论图 3、4，第 6 页为结论。
+- [[_Documents/docs/mineru_output/1.4 He_2012_ApJL_745_L8/1.4 He_2012_ApJL_745_L8\|MinerU 正文]]。以上公式、参数与图号已对照 PDF；所插四张图从原文相应页面提取，保留必要面板、坐标和图例。
+
+# 5 Solar wind proton temperature anisotropy: Linear theory and WIND/SWE observations (ai generated)
+Hellinger, P., P. Trávníček, J. C. Kasper, and A. J. Lazarus (2006), Solar wind proton temperature anisotropy: Linear theory and WIND/SWE observations, _Geophys. Res. Lett._, 33, L09101, [doi:10.1029/2006GL025925](https://doi.org/10.1029/2006GL025925).
+{ #paper-hellinger-2006-339fd5}
+
+## 5.1 补充：术语
+| 术语 | 含义 |
+| --- | --- |
+| 5.1 平行 beta 与温度各向异性 | [[_Documents/appendix/1 Plasma Waves#5.1 平行 beta 与温度各向异性\| 联合描述热压相对磁压的大小与不同方向的温度差]] |
+| 5.2 双麦克斯韦与核心质子 | [[_Documents/appendix/1 Plasma Waves#5.2 双麦克斯韦与核心质子\| 区分两方向温度的模型，以及核心与整体参数的区别]] |
+| 5.3 平行与斜向分支 | [[_Documents/appendix/1 Plasma Waves#5.3 平行与斜向分支\| 按波矢相对背景磁场的方向区分各向异性驱动的不稳定性]] |
+| 5.4 有限增长率阈值 | [[_Documents/appendix/1 Plasma Waves#5.4 有限增长率阈值\| 给定最大增长率时的参数边界，须保留增长率归一化]] |
+## 5.2 简述
+本文把 **WIND/SWE 在 1995–2001 年观测到的质子参数分布**与四类不稳定性的 Vlasov 线性计算放在同一个平面比较。主要发现是：**慢太阳风在高 beta 下的温度各向异性边界更接近镜模与斜向 fire hose；而简单双麦克斯韦模型在质子 beta 不特别高时，通常预期质子回旋与平行 fire hose 更容易先被激发。** 作者指出，极高质子 beta（约大于 10）是线性预期的例外。 快太阳风则呈现明显的核心质子各向异性与 beta 的反相关。论文既给出可复用的阈值参数，也提出了需要用真实分布、持续驱动和非线性演化解释的观测差异。
+### 5.2.1 数据与参数：在什么平面上比较？（原文 §3、Appendix）
+令质子温度各向异性为 $A_p$，平行和垂直 beta 为 $\beta_{\parallel p}$、$\beta_{\perp p}$：
+$$
+A_p=\frac{T_{\perp p}}{T_{\parallel p}},\qquad
+\beta_{\parallel p}=\frac{2\mu_0 n_p k_B T_{\parallel p}}{B_0^2},\qquad
+\beta_{\perp p}=A_p\beta_{\parallel p}.
+$$
+平行、垂直均相对于背景磁场；$B_0$ 是场强，$n_p$ 是质子数密度，$k_B$ 为玻尔兹曼常数，$\mu_0$ 为真空磁导率。$A_p=1$ 表示温度各向同性，$A_p>1$ 为垂直方向更热，$A_p<1$ 为平行方向更热。两幅主图均以平行 beta 为横轴、温度比为纵轴。
+
+WIND/SWE 的两台法拉第杯（Faraday cup）测量粒子产生的电流；作者结合 MFI 磁场仪提供的 3 s 磁场方向，对双麦克斯韦模型作非线性最小二乘拟合，得到密度及两个方向的温度。拟合分离核心质子与 alpha 粒子、质子束的贡献；原文引用的核心温度估计精度约为 8%。**本文以 $600\,\mathrm{km\,s^{-1}}$ 为快慢风分界**：慢风为 $v_{\mathrm{sw}}\leq600\,\mathrm{km\,s^{-1}}$，快风为更高速度。
+
+慢风分析假定没有质子束，因而把核心参数等同于全体质子参数。快风则明确使用核心质子的 $A_c=T_{\perp c}/T_{\parallel c}$ 和 $\beta_{\parallel c}=2\mu_0n_ck_BT_{\parallel c}/B_0^2$，下标 $c$ 及 $n_c$ 分别表示核心群及其数密度。这个区别关系到理论曲线究竟在与哪一群粒子比较。
+### 5.2.2 四类线性阈值及参数表（原文 §2、式 3、Table 1）
+线性模型由双麦克斯韦质子和各向同性麦克斯韦电子组成，设电子 beta 为 $\beta_e=1$，电子等离子体角频率与电子回旋角频率之比为 $\omega_{pe}/\Omega_{ce}=100$。作者计算各分支的最大线性增长率 $\gamma_{\max}$，再拟合 **$\gamma_{\max}/\Omega_{cp}=10^{-3}$** 的等值线：
+$$
+A_{\mathrm{th}}(\beta_{\parallel p})
+=1+\frac{a}{(\beta_{\parallel p}-\beta_0)^b}.
+$$
+这里 $a,b,\beta_0$ 均为拟合参数，$\Omega_{cp}=eB_0/m_p$ 是质子回旋角频率，$e$ 为元电荷、$m_p$ 为质子质量；原文以 $\omega_{cp}$ 表示同一角频率。$A_{\mathrm{th}}$ 表示达到所选增长率时的温度比，**不是严格零增长率的边缘稳定线**。参数逐项核对自 [PDF 第 2 页 Table 1](/img/user/_Documents/docs/1%20Plasma%20Waves/1.5%20Hellinger_2006_GRL_Solar%20wind%20proton%20temperature%20anisotropy.pdf)。
+
+| 不稳定性分支 | $a$ | $b$ | $\beta_0$ | 图 1、2 中的线型 |
+| --- | --- | --- | --- | --- |
+| 质子回旋 proton cyclotron | 0.43 | 0.42 | −0.0004 | 实线 |
+| 镜模 mirror | 0.77 | 0.76 | −0.016 | 点线 |
+| 平行 fire hose | −0.47 | 0.53 | 0.59 | 虚线 |
+| 斜向 fire hose | −1.4 | 1.0 | −0.11 | 点划线 |
+
+拟合计算覆盖 $0.01\leq\beta_{\parallel p}\leq30$、$0.1\leq A_p\leq10$；实际代入还要满足 $\beta_{\parallel p}>\beta_0$，且所得温度比在该范围内。对前两支，固定 beta 时向更大的 $A_p$ 移动会进入更强的不稳定区；对两支 fire hose，则是向更小的 $A_p$ 移动。回旋与镜模的 $\beta_0$ 接近零，而两支 fire hose 的偏移量需要保留。
+
+**代入例子（由表中参数计算）**：$\beta_{\parallel p}=2$ 时，四条有限增长率线分别给出 $A_{\mathrm{th}}\approx1.321$（回旋）、1.452（镜模）、0.608（平行 fire hose）、0.336（斜向 fire hose）。从各向同性出发，上侧会先越过回旋线，下侧会先越过平行 fire hose 线；这使下面观测边界更接近另两支的现象格外值得解释。
+### 5.2.3 慢太阳风：高 beta 的上下边界更接近哪一支？（原文 §3.1、图 1）
+下图左右使用同一组慢风观测分布，分别叠加两组理论曲线。颜色给出观测出现频度，采用对数色标；曲线标注的 $10^{-3}$、$10^{-2}$、$10^{-1}$ 为 $\gamma_{\max}/\Omega_{cp}$。因此，看边界是否贴近曲线时，需要同时辨认分支线型与增长率标签。
+![_Documents/docs/mineru_output/1.5 Hellinger_2006_GRL_Solar wind proton temperature anisotropy/images/6e4ede327a980937880303b00d6ac4d7b5b925f2b4730351157c37fcf027682d.jpg\|center\|820](/img/user/_Documents/docs/mineru_output/1.5%20Hellinger_2006_GRL_Solar%20wind%20proton%20temperature%20anisotropy/images/6e4ede327a980937880303b00d6ac4d7b5b925f2b4730351157c37fcf027682d.jpg)
+*Figure 1：1995–2001 年慢风的 $(\beta_{\parallel p},A_p)$ 分布。左：质子回旋实线、平行 fire hose 虚线；右：镜模点线、斜向 fire hose 点划线。*
+上侧 $A_p>1$ 的观测边缘与镜模阈值较为相符，回旋阈值没有形成相应的明显边界；下侧 $A_p<1$ 的边缘至少在 $\beta_{\parallel p}\gtrsim2$ 时更接近斜向 fire hose。作者还指出，斜向 fire hose 的 $10^{-3}$ 与 $10^{-2}$ 两条等增长率线在此图尺度上几乎无法区分。
+
+多数样本位于四支理论所对应的不稳定区域之外，而稀疏边缘揭示了不同分支可能起作用的位置。**这个统计比较支持慢风边界与斜向分支的联系；其物理问题是：为什么线性模型中较容易激发的平行分支，没有把分布始终限制在它们自己的阈值附近？**
+### 5.2.4 快太阳风：核心质子的反相关（原文 §3.2、图 2）
+快风样本沿一条倾斜的带状分布聚集，$\beta_{\parallel c}$ 增大时 $A_c$ 减小。图中额外的“一划三点”线表示作者从 Marsch 等（2004）的 HELIOS 观测引用的经验关系：
+$$
+A_c\simeq\frac{1.16}{\beta_{\parallel c}^{0.55}}.
+$$
+这是核心质子分布的经验反相关关系，与前面四支不稳定性的等增长率拟合式用途不同；这里的表达式没有常数项 1，也没有偏移量 $\beta_0$。
+![_Documents/docs/mineru_output/1.5 Hellinger_2006_GRL_Solar wind proton temperature anisotropy/images/a9dcb746e9b5c49cb2c3cbc805b8c88982fb867f69154191a490c081ba118b1e.jpg\|center\|820](/img/user/_Documents/docs/mineru_output/1.5%20Hellinger_2006_GRL_Solar%20wind%20proton%20temperature%20anisotropy/images/a9dcb746e9b5c49cb2c3cbc805b8c88982fb867f69154191a490c081ba118b1e.jpg)
+*Figure 2：快风核心质子的 $(\beta_{\parallel c},A_c)$ 分布，采用线性色标；四支增长率曲线的线型与图 1 相同，另加上述 HELIOS 经验反相关线。理论叠加时将核心参数代入双麦克斯韦质子模型。*
+WIND 的快风核心分布与该 HELIOS 反相关关系相似。对于 $A_c>1$，镜模似乎只提供较弱的限制，回旋阈值仍未显示相应限制；对于 $A_c<1$，作者提出平行 fire hose 可能起约束作用。**快风不能直接照搬慢风“上下均接近斜向分支”的结论。** 此外，核心质子的温度比与整个“核心＋束流”分布的温度比不同，使用核心参数与使用全体质子参数得到的阈值比较也会不同。
+### 5.2.5 作者怎样解释观测与线性预期的差别？（原文 §4）
+作者沿两条路线讨论这一差别。第一，真实质子分布会偏离双麦克斯韦，尤其在快风中；束流、alpha 粒子丰度与电子温度等也会改变各分支的稳定性。用两个温度描述分布方便比较，但真实分布的其他特征仍会影响波粒作用。
+
+第二，**线性增长与非线性饱和、持续驱动共同决定最终分布**。作者援引的混合模拟提示，镜模和斜向 fire hose 在非线性演化中可能比各自竞争的平行分支更能持续起作用。近径向磁场中的太阳风膨胀倾向于驱动 $T_{\parallel p}>T_{\perp p}$，可能把系统推过平行 fire hose 区域，进一步激发斜向分支；左旋回旋波的共振加热则可驱动 $T_{\perp p}>T_{\parallel p}$，并可能参与形成快风的反相关。原文同时指出，所引用膨胀模拟采用的时间尺度并不真实，这些机制是解释观测差异的候选路线。
+
+本文最有用的做法，是把**分布所用的粒子群、理论假设、增长率和观测边界**放在一起判断。与镜模结构阅读衔接时，可对照 [[_Documents/2 Coherent structures#7.1.3 局地统计：beta 相关性如何与稳定性区分？（原文 §3）\|Soucek 等（2008）的局地稳定性与峰／洞统计]]：本文表 1 给出有限增长率的动力学阈值，那里还讨论了边缘稳定性及结构形态与参数的关系。
+## 5.3 链接
+- [原文 PDF](/img/user/_Documents/docs/1%20Plasma%20Waves/1.5%20Hellinger_2006_GRL_Solar%20wind%20proton%20temperature%20anisotropy.pdf)：第 1–2 页为线性模型、阈值与观测方法，第 3 页为两张主图，第 2–4 页为讨论，第 4 页为符号定义。
+- [[_Documents/docs/mineru_output/1.5 Hellinger_2006_GRL_Solar wind proton temperature anisotropy/1.5 Hellinger_2006_GRL_Solar wind proton temperature anisotropy\|MinerU 正文]]；[[_Documents/docs/1 Plasma Waves/1.5 Hellinger_2006_GRL_Solar wind proton temperature anisotropy_Table1_transcribed.tsv|已有 Table 1 人工转录]]（转录附件，不是出版商 SI 原文件）。本文笔记的参数、公式及图号以 PDF 核对为准。
 
 
 
