@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/_Documents/3 MHD Turbulence/","noteIcon":"default","created":"2026-06-15T09:49:36.656+08:00","updated":"2026-12-05T14:16:48.000+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/_Documents/3 MHD Turbulence/","noteIcon":"default","created":"2026-12-07T21:31:06.965+08:00","updated":"2026-12-07T21:31:05.000+08:00","dg-note-properties":{}}
 ---
 
 [[_Documents/文献索引\|返回文献索引]]
@@ -728,7 +728,6 @@ $$
 *原文 Figure 2（[PDF 第 4 页](/img/user/_Documents/docs/3%20MHD%20Turbulence/3.9%20Wang%20et%20al.%202018%20-%20Ion-Scale%20Spectral%20Break.pdf)）：黑线是磁功率谱，横轴为航天器参考系频率（Hz），纵轴为磁场功率谱密度（$\mathrm{nT^2/Hz}$）；橙色直线分别拟合拐点两侧，橙点标出拟合区间端点，橙色竖虚线为交点 $f_b$。红、蓝箭头分别为 $f_{d_i}$ 和 $f_{\rho_i}$；谱作了 33 点中心平滑。*
 
 图中 2011-05-02 的例子取 $V_{\rm SW}=680\,\mathrm{km\,s^{-1}}$、$\beta=0.534$。低频 $0.005$–$0.2\,\mathrm{Hz}$ 和高频 $0.5$–$1.4\,\mathrm{Hz}$ 的拟合斜率分别为 $-1.612\pm0.001$ 和 $-3.704\pm0.002$，交点为 $f_b=0.362\,\mathrm{Hz}$；两个尺度参照分别为 $f_{d_i}=0.644\,\mathrm{Hz}$ 和 $f_{\rho_i}=0.880\,\mathrm{Hz}$。这个例子中，**观测拐点低于两个参考频率**，因此参考线不能直接当作拟合得到的拐点。
-
 ## 9.3 两种离子尺度如何进入比较？
 本文把离子温度记作 $T_i$，定义热速度 $v_{ti}=\sqrt{2k_BT_i/m_i}$、回旋角频率 $\Omega_i=eB/m_i$、回旋半径 $\rho_i=v_{ti}/\Omega_i$ 和惯性长度 $d_i=c/\omega_{pi}$。离子热压与磁压之比及两个对流参考频率为
 $$
@@ -737,14 +736,12 @@ f_{d_i}=\frac{V_{\rm SW}}{2\pi d_i},\qquad
 f_{\rho_i}=\frac{V_{\rm SW}}{2\pi\rho_i}.
 $$
 在这些质子尺度定义下，$d_i=V_A/\Omega_i$，故 $\rho_i/d_i=\sqrt{\beta}$。当 $\beta\simeq1$ 时，两种尺度及其参考频率接近；离开 1 后它们逐渐分开，才有更好的条件比较尺度依赖。这里的频率是用流速换算出的**尺度参照**；从航天器频率理解空间尺度时，还要考虑结构本征频率与采样方向。本文写的是 $T_i$ 和 $\beta$；与使用垂直温度 $T_\perp$ 的分析比较时，需要先对齐温度定义。
-
 ## 9.4 结果：相关性、归一化与 $\beta$
 ### 9.4.1 比较频率和一维换算波数
 ![_Documents/docs/mineru_output/3.9 Wang et al. 2018 - Ion-Scale Spectral Break/images/pdf-p05-fig04.png\|center\|760](/img/user/_Documents/docs/mineru_output/3.9%20Wang%20et%20al.%202018%20-%20Ion-Scale%20Spectral%20Break/images/pdf-p05-fig04.png)
 *原文 Figure 4（[PDF 第 5 页](/img/user/_Documents/docs/3%20MHD%20Turbulence/3.9%20Wang%20et%20al.%202018%20-%20Ion-Scale%20Spectral%20Break.pdf)）：每个点对应一个样本。上排纵轴为 $f_b$，横轴依次为 $f_{d_i}$、$f_{\rho_i}$，单位均为 Hz；下排将各频率乘 $2\pi/V_{\rm SW}$，单位为 $\mathrm{km^{-1}}$。图中 cc 为 Spearman 相关系数；黑实线为原图所画直线，图注未说明拟合方式。*
 
 在频率比较中，作者得到 $f_b$ 与 $f_{d_i}$ 的相关系数为 0.812，与 $f_{\rho_i}$ 的相关系数为 0.053；除以流速并乘 $2\pi$ 后，相应相关系数为 0.853 和 0.633。第二种比较相当于把拐点换算为 $2\pi f_b/V_{\rm SW}$，并与 $1/d_i$、$1/\rho_i$ 比较，**不是直接测出了完整三维波矢**。作者指出，单凭这些相关性仍难确定哪种物理机制造成谱拐点。
-
 ### 9.4.2 归一化后与 $\beta$ 的关系
 ![_Documents/docs/mineru_output/3.9 Wang et al. 2018 - Ion-Scale Spectral Break/images/pdf-p06-fig05.png\|center\|500](/img/user/_Documents/docs/mineru_output/3.9%20Wang%20et%20al.%202018%20-%20Ion-Scale%20Spectral%20Break/images/pdf-p06-fig05.png)
 *原文 Figure 5（[PDF 第 6 页](/img/user/_Documents/docs/3%20MHD%20Turbulence/3.9%20Wang%20et%20al.%202018%20-%20Ion-Scale%20Spectral%20Break.pdf)）：横轴为离子 $\beta$；红点、蓝点分别为各样本的 $f_b/f_{d_i}$、$f_b/f_{\rho_i}$。同色阶梯线是六个 $\beta$ 分箱内的平均值，误差棒为各箱标准差，虚线为线性拟合。*
@@ -756,7 +753,6 @@ $$
 \frac{f_b}{f_{\rho_i}}=\sqrt{\beta}\,\frac{f_b}{f_{d_i}}.
 $$
 例如 $\beta=0.25$ 时，前一个比值恰是后一个的一半；若 $f_b/f_{d_i}$ 在样本中变化不大，$f_b/f_{\rho_i}$ 就会随 $\beta$ 增加。实测结果表明用 $f_{d_i}$ 归一化后的比值在这组样本中较稳定；仅凭两条比值曲线的分离和增长，不能证明某一个过程就是唯一原因。
-
 ## 9.5 作者的物理解释及适用边界
 作者讨论了与 $d_i$ 有关的电流片、Hall MHD 效应，也列出离子回旋阻尼等可能解释。谱拐点说明功率律形态发生变化，并可为不同机制提供尺度约束，但本文没有直接量出各机制的耗散或加热贡献，不能仅从拐点位置唯一选定机制。
 

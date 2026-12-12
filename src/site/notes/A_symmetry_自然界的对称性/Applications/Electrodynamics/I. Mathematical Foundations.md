@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A_symmetry_自然界的对称性/Applications/Electrodynamics/I. Mathematical Foundations/","noteIcon":"default","created":"2026-06-15T09:49:53.234+08:00","updated":"2026-09-10T10:29:35.000+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/A_symmetry_自然界的对称性/Applications/Electrodynamics/I. Mathematical Foundations/","noteIcon":"default","created":"2026-09-20T12:28:41.628+08:00","updated":"2026-09-10T10:29:34.000+08:00","dg-note-properties":{}}
 ---
 
 

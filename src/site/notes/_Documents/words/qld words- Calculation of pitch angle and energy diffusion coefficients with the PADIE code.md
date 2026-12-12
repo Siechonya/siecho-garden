@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/_Documents/words/qld words- Calculation of pitch angle and energy diffusion coefficients with the PADIE code/","noteIcon":"default","created":"2026-06-15T09:49:45.942+08:00","updated":"2025-12-07T14:09:31.782+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/_Documents/words/qld words- Calculation of pitch angle and energy diffusion coefficients with the PADIE code/","noteIcon":"default","created":"2026-06-15T13:13:10.694+08:00","updated":"2026-06-15T11:04:10.000+08:00","dg-note-properties":{}}
 ---
 
 ### 0.1.1 Calculation of pitch angle and energy diffusion coefficients with the PADIE code  

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/TEX/Guide to LaTeX (4 edition)/Guide to LaTeX/","noteIcon":"default","created":"2026-06-15T09:47:15.784+08:00","updated":"2026-02-23T14:45:04.503+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/TEX/Guide to LaTeX (4 edition)/Guide to LaTeX/","noteIcon":"default","created":"2026-06-15T13:11:14.537+08:00","updated":"2026-02-23T14:45:04.000+08:00","dg-note-properties":{}}
 ---
 
 

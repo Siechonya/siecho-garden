@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/助教/电动26春/EMD_answer_tau/Answer_for_HW4/","noteIcon":"default","created":"2026-06-15T09:49:24.896+08:00","updated":"2026-03-28T21:02:26.372+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/助教/电动26春/EMD_answer_tau/Answer_for_HW4/","noteIcon":"default","created":"2026-09-01T22:00:56.152+08:00","updated":"2026-06-15T11:04:57.000+08:00","dg-note-properties":{}}
 ---
 
 

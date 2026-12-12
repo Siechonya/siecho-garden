@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A_symmetry_自然界的对称性/Applications/Quantum Field Theory - Field/","noteIcon":"default","created":"2026-06-15T09:49:53.248+08:00","updated":"2025-11-18T22:30:07.227+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/A_symmetry_自然界的对称性/Applications/Quantum Field Theory - Field/","noteIcon":"default","created":"2026-06-15T13:09:31.852+08:00","updated":"2026-06-15T10:38:18.000+08:00","dg-note-properties":{}}
 ---
 
 

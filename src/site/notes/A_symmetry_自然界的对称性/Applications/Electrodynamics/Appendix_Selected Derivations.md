@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A_symmetry_自然界的对称性/Applications/Electrodynamics/Appendix_Selected Derivations/","noteIcon":"default","created":"2026-06-15T09:49:53.224+08:00","updated":"2026-09-10T10:29:34.972+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/A_symmetry_自然界的对称性/Applications/Electrodynamics/Appendix_Selected Derivations/","noteIcon":"default","created":"2026-09-20T12:28:41.952+08:00","updated":"2026-09-10T10:29:34.000+08:00","dg-note-properties":{}}
 ---
 
 > This document supplements some rather complex proof processes within [[A_symmetry_自然界的对称性/Applications/Electrodynamics/I. Mathematical Foundations\|I]] and [[A_symmetry_自然界的对称性/Applications/Electrodynamics/II. Electrodynamics Formulas\|II]] 
