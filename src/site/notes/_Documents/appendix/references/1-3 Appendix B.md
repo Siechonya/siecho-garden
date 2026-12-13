@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/_Documents/appendix/references/1-3 Appendix B/","noteIcon":"default","created":"2026-10-01T16:01:11.587+08:00","updated":"2026-09-29T00:18:46.000+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/_Documents/appendix/references/1-3 Appendix B/","noteIcon":"default","created":"2026-06-15T09:49:45.710+08:00","updated":"2026-09-29T00:18:46.253+08:00","dg-note-properties":{}}
 ---
 
 For $k_\perp = k_\perp (\omega, X) = k\sin\psi$ and $k_\parallel = k_\parallel(\omega, X) =k \cos\psi$, the Jacobian is given by  

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/__AAA_Space Physics/Introduction of Solar Physics/","noteIcon":"default","created":"2026-11-04T17:37:14.910+08:00","updated":"2026-06-15T10:34:02.000+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/__AAA_Space Physics/Introduction of Solar Physics/","noteIcon":"default","created":"2026-06-15T09:49:53.099+08:00","updated":"2026-03-25T11:51:34.281+08:00","dg-note-properties":{}}
 ---
 
 # 1 CH.1 太阳概况  

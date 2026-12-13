@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/_Documents/1 Plasma Waves/","noteIcon":"default","created":"2026-12-03T17:13:00.072+08:00","updated":"2026-12-03T17:12:55.000+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/_Documents/1 Plasma Waves/","noteIcon":"default","created":"2026-06-15T09:49:36.645+08:00","updated":"2026-12-03T17:12:55.000+08:00","dg-note-properties":{}}
 ---
 
 [[_Documents/文献索引\|返回文献索引]]

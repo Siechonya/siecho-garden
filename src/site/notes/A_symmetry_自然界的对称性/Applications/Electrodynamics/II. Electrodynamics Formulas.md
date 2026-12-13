@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/A_symmetry_自然界的对称性/Applications/Electrodynamics/II. Electrodynamics Formulas/","noteIcon":"default","created":"2026-09-20T12:28:44.100+08:00","updated":"2026-09-10T10:29:55.000+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/A_symmetry_自然界的对称性/Applications/Electrodynamics/II. Electrodynamics Formulas/","noteIcon":"default","created":"2026-06-15T09:49:53.230+08:00","updated":"2026-09-10T10:29:55.390+08:00","dg-note-properties":{}}
 ---
 
 

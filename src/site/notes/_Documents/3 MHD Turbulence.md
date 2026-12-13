@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/_Documents/3 MHD Turbulence/","noteIcon":"default","created":"2026-12-07T21:31:06.965+08:00","updated":"2026-12-07T21:31:05.000+08:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/_Documents/3 MHD Turbulence/","noteIcon":"default","created":"2026-06-15T09:49:36.656+08:00","updated":"2026-12-07T21:31:05.273+08:00","dg-note-properties":{}}
 ---
 
 [[_Documents/文献索引\|返回文献索引]]
